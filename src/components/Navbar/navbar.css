@@ -1,0 +1,49 @@
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    background-color: gray;
+}
+
+nav input {
+    width: 649px;
+    height: 44px;
+    padding: 0px 20px;
+    border: 1px solid #c9c9c9;
+    outline: none;
+    background-color: #eaeaea;
+    border-radius: 10px;
+    padding-right: 36px;
+    height: 38px;
+    position: relative;
+    right: 27%;
+    color: black;
+}
+
+nav img {
+    margin-right: 20%;
+}
+
+
+nav .user-icon,
+.cart-icon {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.search-icon {
+    font-size: 24px;
+    cursor: pointer;
+    position: absolute;
+    right: 190px;
+    width: 18px;
+    height: 18px;
+    pointer-events: none;
+}
+
+.search-bar {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
